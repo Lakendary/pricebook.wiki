@@ -1,15 +1,19 @@
-#Introduction
-In PriceBook you can keep track of your invoices by store. 
-![Example of Stores in PriceBook](https://drive.google.com/open?id=1kIpdF-RgIFzrYXh561gxswGEA4aVddd5)
+# Introduction
+In PriceBook you can keep track of your invoices by store and the user can manage those stores by adding, editing and deleting store. 
+![Example of Stores in PriceBook](https://www.jaderickerts.com/images/projects/pricebook/Stores%2001.PNG)
 
-##Creating a new store
-Double click on the store icon to view all stores, then click on the new button to create a new store. 
-There are only two fields to capture for a store, which is the name of the store and the location of the store. In location you can decide if you want capture the name of the mall or shopping center the shop is located in or you use the name of the city or suburb.
-Click the save button when you are done entering the relevant information. Click the reset button to clear all fields.
-![Adding a new store in PriceBook](https://drive.google.com/open?id=1Ca5q0Kks8J9QqN4idEqS-LTOqdDzzO0b)
+## Creating a new store
+Double click on the store icon to view all stores, then click on the *New* button to create a new store. 
+There are only two fields to capture for a store, which is the *Name* of the store and the *Location* of the store. In location you can decide if you want capture the name of the mall or shopping center the shop is located in or you use the name of the city or suburb.
+Click the *Save* button when you are done entering the relevant information. Click the *Reset* button to clear all fields.
 
-##Editing an existing store
-Double click on the store icon to view all stores, select the store you want to edit, then click the edit button to amend an existing store.
-Edit the existing information in the fields. To reset back to defaults, click the reset button. Click the edit button when you are done editing. 
+![Adding a new store in PriceBook](https://www.jaderickerts.com/images/projects/pricebook/Stores%2002.PNG)
 
-##Deleting an existing store
+## Editing an existing store
+Double click on the store icon to view all stores, select the store you want to edit, then click the *Edit* button to amend an existing store.
+Edit the existing information in the fields. To *Reset* back to defaults, click the reset button. Click the *Edit* button to save your changes. 
+
+## Deleting an existing store
+Double click on the store icon to view all stores, select the store you want to delete, then click the *Delete* button to remove an existing store.
+A message box with details of the store you are about to delete is displayed. Confirm whether that it's the right store and click *Yes* to delete the store. Click *No* or *Cancel* to abort if you no longer wish to delete the selected store.
+![Adding a new store in PriceBook](https://www.jaderickerts.com/images/projects/pricebook/Stores%2003.PNG)
