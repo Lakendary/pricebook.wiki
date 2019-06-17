@@ -6,7 +6,7 @@ Products are the individual items you purchase. Each product should have its own
 ![Screen shot of products](https://www.jaderickerts.com/images/projects/pricebook/Products%2001.PNG)
 
 # Creating a new product
-Double click on the product icon to view all products, then click on the *New* button to create a new product. 
+Double click on ![Product icon](https://www.jaderickerts.com/images/projects/pricebook/Products%2004.PNG) the product icon to view all products, then click on the *New* button to create a new product. 
 
 The following needs to be captured for each product:
 * *Product Description* : Name of the product. **Tip:** The first part of the description should be the flavor/color of the product and the last part should be same as the product link name. See screen shot as an example.
