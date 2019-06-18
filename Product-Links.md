@@ -6,7 +6,7 @@ Product links is grouping of similar products that differ only by brand, pack si
 ![Screen shot of product links](https://www.jaderickerts.com/images/projects/pricebook/Product%20Links%2001.PNG)
 
 # Creating a new product link
-Double click on ![Product link icon](www.jaderickerts.com/images/projects/pricebook/Product Links 04.PNG) the product link icon to view all product links, then click on the *New* button to create a new product link. 
+Double click on ![Product link icon](https://www.jaderickerts.com/images/projects/pricebook/Product%20Links%2004.PNG) the product link icon to view all product links, then click on the *New* button to create a new product link. 
 
 The following needs to be captured for each product link:
 * *Product Link Name* : Name of the product link
@@ -20,9 +20,9 @@ Click the *Save* button when you are done entering the relevant information. Cli
 ![Screen shot of creating a product link](https://www.jaderickerts.com/images/projects/pricebook/Product%20Links%2002.PNG)
 
 # Editing an existing product link
-Double click on ![Product link icon](www.jaderickerts.com/images/projects/pricebook/Product Links 04.PNG) the product link icon to view all product links, select the product link you want to edit, then click the *Edit* button to amend the selected product link. Edit the existing information in the fields. To reset back to defaults, click the *Reset* button. Click the *Edit* button to save your changes.
+Double click on ![Product link icon](https://www.jaderickerts.com/images/projects/pricebook/Product%20Links%2004.PNG) the product link icon to view all product links, select the product link you want to edit, then click the *Edit* button to amend the selected product link. Edit the existing information in the fields. To reset back to defaults, click the *Reset* button. Click the *Edit* button to save your changes.
 
 # Deleting an existing product link
-Double click on ![Product link icon](www.jaderickerts.com/images/projects/pricebook/Product Links 04.PNG) the product link icon to view all product links, select the product link you want to delete, then click the *Delete* button to remove the selected product link. A message box with details of the product link you are about to delete is displayed. Confirm whether it's the right product link and click *Yes* to delete the product link. Click *No* or *Cancel* to abort if you no longer wish to delete the selected product link.
+Double click on ![Product link icon](https://www.jaderickerts.com/images/projects/pricebook/Product%20Links%2004.PNG) the product link icon to view all product links, select the product link you want to delete, then click the *Delete* button to remove the selected product link. A message box with details of the product link you are about to delete is displayed. Confirm whether it's the right product link and click *Yes* to delete the product link. Click *No* or *Cancel* to abort if you no longer wish to delete the selected product link.
 
 ![Screen shot of deleting a product link](https://www.jaderickerts.com/images/projects/pricebook/Product%20Links%2003.PNG)
